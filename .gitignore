@@ -27,3 +27,5 @@ data/registrations.db-shm
 *.njsproj
 *.sln
 *.sw?
+
+*.zip
