@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import { useContent } from "../context/LanguageContext";
 
-const heroImages = ["/gallery/kamsale-stage.jpg", "/gallery/0.jpeg", "/gallery/2.jpeg"];
+const heroImages = ["/gallery/kamsale-stage.jpg", "/gallery/0.jpeg"];
 const SLIDE_DURATION = 5000;
 
 export function Hero() {

@@ -4,6 +4,7 @@ import { About } from "../components/About";
 import { Services } from "../components/Services";
 import { Gallery } from "../components/Gallery";
 import { UpcomingEvents } from "../components/UpcomingEvents";
+import { GeneralRegistration } from "../components/GeneralRegistration";
 import { Testimonials } from "../components/Testimonials";
 import { Contact } from "../components/Contact";
 
@@ -16,6 +17,7 @@ export function HomePage() {
       <Services />
       <Gallery />
       <UpcomingEvents />
+      <GeneralRegistration />
       <Testimonials />
       <Contact />
     </>

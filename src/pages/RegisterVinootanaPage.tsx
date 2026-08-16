@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ChevronDown, CheckCircle2, ArrowLeft } from "lucide-react";
 import { useContent } from "../context/LanguageContext";
-import { RegistrationWizard } from "../registration/RegistrationWizard";
+import { VinothanaMusicEnquiry } from "../registration/VinothanaMusicEnquiry";
 
 function FaqItem({
   question,
@@ -227,10 +227,25 @@ export function RegisterVinootanaPage() {
               {page.form.heading}
             </h2>
             <p className="mt-4 text-warm-gray max-w-xl mx-auto">
-              {page.form.subtitle}
+              Registration for this competition is only for Singing, Music
+              Composition and Lyrics / Songwriting.
             </p>
           </div>
-          <RegistrationWizard />
+
+          {/* Vinothana-specific music registration only. The general Kamsale
+              Entertainment registration lives on its own page. */}
+          <VinothanaMusicEnquiry />
+
+          <p className="mt-10 text-center text-sm text-warm-gray">
+            Looking for general talent registration (dance, acting, camera,
+            writing and more)?{" "}
+            <Link
+              to="/register/kamsale-entertainment"
+              className="font-medium text-gold-600 hover:text-gold-700 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-500 rounded"
+            >
+              Register with Kamsale Entertainment
+            </Link>
+          </p>
         </div>
       </section>
     </>

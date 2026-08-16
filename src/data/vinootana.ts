@@ -1,13 +1,19 @@
 export const VINOOTANA_FAQ = [
   {
+    question: "What is Vinootana Golden Singers?",
+    answer:
+      "Vinoothana Golden Singers is a free music competition for differently-abled individuals, composers, and lyricists to discover and celebrate talent, judged by renowned celebrities and mentors, offering exposure and guidance.It is more than a competition it connects talent with opportunity without financial barriers.It is a competition for real talents."
+  },
+
+  {
     question: "Who can register for Vinootana Golden Singers?",
     answer:
-      "Talented specially-abled individuals across Karnataka who wish to showcase their abilities in singing, dance, acting, choreography, direction, cinematography, and other performance arts are welcome to apply.",
+      "Talented specially-abled individuals across Karnataka who wish to showcase their abilities in singing,  music composers and lyricists are all welcome to apply."
   },
-  {
+      {
     question: "Is there a registration fee?",
     answer:
-      "Registration details and any applicable fees will be communicated during the review process. Submit your application to begin the audition journey.",
+      "there will be no registration fees or hidden charges for this event",
   },
   {
     question: "What should I upload for the audition?",

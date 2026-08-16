@@ -11,6 +11,12 @@ const RegisterVinootanaPage = lazy(() =>
   }))
 );
 
+const RegisterKamsalePage = lazy(() =>
+  import("./pages/RegisterKamsalePage").then((m) => ({
+    default: m.RegisterKamsalePage,
+  }))
+);
+
 const RegisterSuccessPage = lazy(() =>
   import("./pages/RegisterSuccessPage").then((m) => ({
     default: m.RegisterSuccessPage,
@@ -49,6 +55,15 @@ function App() {
               element={
                 <PageLayout>
                   <RegisterVinootanaPage />
+                </PageLayout>
+              }
+            />
+
+            <Route
+              path="/register/kamsale-entertainment"
+              element={
+                <PageLayout>
+                  <RegisterKamsalePage />
                 </PageLayout>
               }
             />

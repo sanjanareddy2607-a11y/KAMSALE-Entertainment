@@ -76,15 +76,12 @@ export const GALLERY = {
   images: [
     "/gallery/kamsale-stage.jpg",
     "/gallery/0.jpeg",
-    "/gallery/1.jpeg",
-    "/gallery/2.jpeg",
     "/gallery/3.jpeg",
     "/gallery/4.jpeg",
     "/gallery/5.jpeg",
     "/gallery/6.jpeg",
     "/gallery/8.jpeg",
     "/gallery/9.jpeg",
-    "/gallery/22.jpeg",
   ],
 } as const;
 

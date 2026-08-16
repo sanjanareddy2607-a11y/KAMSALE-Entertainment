@@ -83,15 +83,12 @@ const EN = {
     images: [
       "/gallery/kamsale-stage.jpg",
       "/gallery/0.jpeg",
-      "/gallery/1.jpeg",
-      "/gallery/2.jpeg",
       "/gallery/3.jpeg",
       "/gallery/4.jpeg",
       "/gallery/5.jpeg",
       "/gallery/6.jpeg",
       "/gallery/8.jpeg",
       "/gallery/9.jpeg",
-      "/gallery/22.jpeg",
     ],
   },
   testimonials: {
@@ -230,14 +227,20 @@ const EN = {
       heading: "Frequently Asked Questions",
       items: [
         {
+    question: "What is Vinootana Golden Singers?",
+    answer:
+      "Vinoothana Golden Singers is a free music competition for differently-abled individuals, composers, and lyricists to discover and celebrate talent, judged by renowned celebrities and mentors, offering exposure and guidance.It is more than a competition it connects talent with opportunity without financial barriers.It is a competition for real talents."
+  },
+
+        {
           question: "Who can register for Vinootana Golden Singers?",
           answer:
-            "Talented specially-abled individuals across Karnataka who wish to showcase their abilities in singing, dance, acting, choreography, direction, cinematography, and other performance arts are welcome to apply.",
+            "Talented specially-abled individuals across Karnataka who wish to showcase their abilities in singing,  music composers and lyricists are all welcome to apply.",
         },
         {
           question: "Is there a registration fee?",
           answer:
-            "Registration details and any applicable fees will be communicated during the review process. Submit your application to begin the audition journey.",
+            "there will be no registration fees or hidden charges for this event",
         },
         {
           question: "What should I upload for the audition?",
@@ -361,15 +364,12 @@ const KN: typeof EN = {
     images: [
       "/gallery/kamsale-stage.jpg",
       "/gallery/0.jpeg",
-      "/gallery/1.jpeg",
-      "/gallery/2.jpeg",
       "/gallery/3.jpeg",
       "/gallery/4.jpeg",
       "/gallery/5.jpeg",
       "/gallery/6.jpeg",
       "/gallery/8.jpeg",
       "/gallery/9.jpeg",
-      "/gallery/22.jpeg",
     ],
   },
   testimonials: {
@@ -503,15 +503,22 @@ const KN: typeof EN = {
     faq: {
       heading: "ಪದೇ ಪದೇ ಕೇಳಲಾಗುವ ಪ್ರಶ್ನೆಗಳು",
       items: [
+
+        {
+          question: "ವಿನೂತನ ಗೋಲ್ಡನ್ ಸಿಂಗರ್ಸ್ ಅಂದರೆ ಏನು?",
+          answer:
+            "ವಿನೂತನ ಗೋಲ್ಡನ್ ಸಿಂಗರ್ಸ್ ಎಂಬುದು ವಿಶೇಷ ಚೇತನ ವ್ಯಕ್ತಿಗಳು, ಸಂಗೀತ ನಿರ್ದೇಶಕರು ಮತ್ತು ಸಾಹಿತ್ಯಗಾರರಿಗಾಗಿ ನಡೆಸಲಾಗುವ ಒಂದು ಉಚಿತ ಸಂಗೀತ ಸ್ಪರ್ಧೆಯಾಗಿದೆ. ಪ್ರಸಿದ್ಧ ಗಣ್ಯರು ಮತ್ತು ಮಾರ್ಗದರ್ಶಕರು ಇದರ ತೀರ್ಪುಗಾರರಾಗಿದ್ದು, ಇದು ಪ್ರತಿಭೆಗಳನ್ನು ಗುರುತಿಸಿ ಪ್ರೋತ್ಸಾಹಿಸಲು ವೇದಿಕೆ ಹಾಗೂ ಮಾರ್ಗದರ್ಶನವನ್ನು ನೀಡುತ್ತದೆ. ಇದು ಕೇವಲ ಒಂದು ಸ್ಪರ್ಧೆಯಷ್ಟೇ ಅಲ್ಲದೆ, ಯಾವುದೇ ಆರ್ಥಿಕ ಅಡೆತಡೆಗಳಿಲ್ಲದೆ ಪ್ರತಿಭೆಗೆ ತಕ್ಕ ಅವಕಾಶವನ್ನು ಒದಗಿಸಿಕೊಡುತ್ತದೆ. ಇದು ನಿಜವಾದ ಪ್ರತಿಭೆಗಳಿಗಾಗಿ ಇರುವ ಸ್ಪರ್ಧೆಯಾಗಿದೆ.",
+        },
+
         {
           question: "ವಿನೂತನ ಗೋಲ್ಡನ್ ಸಿಂಗರ್ಸ್‌ಗೆ ಯಾರು ನೋಂದಾಯಿಸಿಕೊಳ್ಳಬಹುದು?",
           answer:
-            "ಗಾಯನ, ನೃತ್ಯ, ನಟನೆ, ನೃತ್ಯ ನಿರ್ದೇಶನ, ನಿರ್ದೇಶನ, ಛಾಯಾಗ್ರಹಣ ಮತ್ತು ಇತರ ಪ್ರದರ್ಶನ ಕಲೆಗಳಲ್ಲಿ ತಮ್ಮ ಸಾಮರ್ಥ್ಯವನ್ನು ಪ್ರದರ್ಶಿಸಲು ಬಯಸುವ ಕರ್ನಾಟಕದಾದ್ಯಂತದ ಪ್ರತಿಭಾವಂತ ವಿಶೇಷ ಚೇತನ ವ್ಯಕ್ತಿಗಳು ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಸ್ವಾಗತ.",
+            "ಗಾಯನದಲ್ಲಿ ತಮ್ಮ ಸಾಮರ್ಥ್ಯವನ್ನು ಪ್ರದರ್ಶಿಸಲು ಬಯಸುವ ಕರ್ನಾಟಕದಾದ್ಯಂತದ ಪ್ರತಿಭಾವಂತ ವಿಶೇಷ ಚೇತನ ವ್ಯಕ್ತಿಗಳು, ಸಂಗೀತ ನಿರ್ದೇಶಕರು ಮತ್ತು ಸಾಹಿತ್ಯಗಾರರು ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಸ್ವಾಗತ.",
         },
         {
           question: "ನೋಂದಣಿ ಶುಲ್ಕ ಇದೆಯೇ?",
           answer:
-            "ನೋಂದಣಿ ವಿವರಗಳು ಮತ್ತು ಯಾವುದೇ ಅನ್ವಯವಾಗುವ ಶುಲ್ಕಗಳನ್ನು ಪರಿಶೀಲನಾ ಪ್ರಕ್ರಿಯೆಯ ಸಮಯದಲ್ಲಿ ತಿಳಿಸಲಾಗುತ್ತದೆ. ಆಡಿಶನ್ ಪ್ರಯಾಣವನ್ನು ಪ್ರಾರಂಭಿಸಲು ನಿಮ್ಮ ಅರ್ಜಿಯನ್ನು ಸಲ್ಲಿಸಿ.",
+            "ಈ ಕಾರ್ಯಕ್ರಮಕ್ಕೆ ಯಾವುದೇ ನೋಂದಣಿ ಶುಲ್ಕ ಅಥವಾ ಗುಪ್ತ ಶುಲ್ಕಗಳು ಇರುವುದಿಲ್ಲ.",
         },
         {
           question: "ಆಡಿಶನ್‌ಗಾಗಿ ನಾನು ಏನು ಅಪ್‌ಲೋಡ್ ಮಾಡಬೇಕು?",
