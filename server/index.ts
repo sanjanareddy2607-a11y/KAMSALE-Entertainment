@@ -6,7 +6,7 @@ import path from "path";
 import fs from "fs";
 import { fileURLToPath } from "url";
 import dotenv from "dotenv";
-import { initDatabase, insertRegistration, searchRegistrations, findRegistrationByGuardianContact } from "./db.ts";
+import { initDatabase, insertRegistration, findRegistrationByGuardianContact } from "./db.ts";
 
 dotenv.config();
 
@@ -199,7 +199,6 @@ app.get("/api/health", (_req, res) => {
   res.json({
     status:    "ok",
     emailMode: process.env.RESEND_API_KEY ? "resend ✅" : "disabled ❌",
-    recipient: RECIPIENT_EMAIL,
   });
 });
 
@@ -302,23 +301,6 @@ app.post(
     }
   }
 );
-
-app.get("/api/registrations/search", (req, res) => {
-  try {
-    const results = searchRegistrations({
-      district:               req.query.district               as string | undefined,
-      primaryTalent:          req.query.primaryTalent          as string | undefined,
-      performanceLevel:       req.query.performanceLevel       as string | undefined,
-      talentExperience:       req.query.talentExperience       as string | undefined,
-      specialAbilityCategory: req.query.specialAbilityCategory as string | undefined,
-      travelComfort:          req.query.travelComfort          as string | undefined,
-    });
-    res.json({ results, count: results.length });
-  } catch (err) {
-    console.error("Search error:", err);
-    res.status(500).json({ error: "Search failed" });
-  }
-});
 
 // ============================================================================
 // STATIC FILES & SPA FALLBACK
